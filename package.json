@@ -1,0 +1,15 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^4.1.11"
+  },
+  "name": "bienes-raices",
+  "version": "1.0.0",
+  "description": "Este proyecto es un sistema web completo para la gestión y publicación de propiedades inmobiliarias, desarrollado en PHP, MySQL, HTML, JavaScript y Tailwind CSS. Es ideal para hosting compartido.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

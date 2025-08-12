@@ -1,0 +1,12 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar Tailwind CSS",
+            "type": "shell",
+            "command": "npx tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/tailwind.css --minify",
+            "problemMatcher": [],
+            "group": "build"
+        }
+    ]
+}
